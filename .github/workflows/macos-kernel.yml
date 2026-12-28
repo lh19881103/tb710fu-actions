@@ -10,7 +10,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: tb710fu-macos-cloud
+  group: tb710fu-macos-cloud-alt
   cancel-in-progress: false
 env:
   HOMEBREW_NO_AUTO_UPDATE: 1
@@ -22,7 +22,7 @@ defaults:
     shell: bash
 jobs:
   kernel:
-    runs-on: macos-26
+    runs-on: macos-15
     timeout-minutes: 90
     steps:
       - name: Check out the private device project
